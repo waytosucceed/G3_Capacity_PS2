@@ -1,0 +1,142 @@
+{
+  "heading": "G3_Comparing And Measuring Capacity",
+  "topics": [
+    {
+      "heading": "Comparing And Measuring Capacity",
+      "questions": [
+  
+  {
+    "questionNo": "Q1",
+    "question": ["The shop owner showed Zara a <b>cup can</b> and a <b>watering can</b>.<br>Which container holds <b>more liquid</b>?"],
+    "options": [
+      {"image": "./assests/images/option/25.png"},
+      {"image": "./assests/images/option/26.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": ["Lucas saw a <b>jug</b> and a <b>glass</b> on the shelf.<br>Which container holds <b>less water</b>?"],
+    "options": [
+      {"image": "./assests/images/option/27.png"},
+      {"image": "./assests/images/option/28.png"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": ["Zara compared a <b>bucket</b> and a <b>bottle</b> in the shop.<br>Which container holds <b>more water</b>?"],
+    "options": [
+      {"image": "./assests/images/option/29.png"},
+      {"image": "./assests/images/option/30.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": ["The shop owner showed Zara a <b>bucket</b> and a <b>bowl</b>. <br><img width = '35%' src = './assests/images/question/31.png' ><br>Which container has <b>greater capacity</b>?"],
+    "options": [
+      {"text": "Bucket"},
+      {"text": "Bowl"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": ["Lucas looked at a <b>jug</b> and a <b>cup</b> on the shelf. <br><img width = '35%' src = './assests/images/question/32.png' ><br>Which container has <b>smaller capacity</b>?"],
+    "options": [
+      {"text": "Jug"},
+      {"text": "Cup"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": ["Lucas saw a <b>water tank</b> and a <b>bucket</b> in the shop. <br><img width = '35%' src = './assests/images/question/33.png' ><br>A water tank holds ______ liquid than a bucket. (more/less)"],
+    "input": [""],
+    "answer": ["more"]
+  },
+  {
+    "questionNo": "Q7",
+    "question": ["Zara compared a <b>bowl</b> and a <b>spoon</b> on the shelf. <br><img width = '35%' src = './assests/images/question/34.png' ><br>A spoon holds ______ liquid than a bowl. (more/less)"],
+    "input": [""],
+    "answer": ["less"]
+  },
+  {
+    "questionNo": "Q8",
+    "question": ["Lucas looked at a <b>watering can</b> and a <b>cup</b>. <br><img width = '35%' src = './assests/images/question/35.png' ><br>A watering can holds ______ liquid than a cup. (more/less)"],
+    "input": [""],
+    "answer": ["more"]
+  },
+  {
+    "questionNo": "Q9",
+    "question": ["Lucas saw three containers at shop: <br>Arrange the containers from <b>smallest capacity</b> to <b>greatest capacity</b>."],
+    "options": [
+      {"text": "Fish tank → Milk carton → Medicine dropper"},
+      {"text": "Milk carton → Medicine dropper → Fish tank"},
+      {"text": "Medicine dropper → Milk carton → Fish tank"}
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": "Q10",
+    "question": ["Zara compared the following containers: <br>Arrange the containers from <b>greatest capacity</b> to <b>smallest capacity</b>."],
+    "options": [
+      {"text": "Water tank truck → Kettle → Eye dropper"},
+      {"text": "Kettle → Water tank truck → Eye dropper"},
+      {"text": "Eye dropper → Kettle → Water tank truck"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/37.png"
+  },
+  {
+    "questionNo": "Q11",
+    "question": ["Lucas saw a <b>spoon</b>, a <b>tea kettle</b>, and a <b>milk tank</b> in the shop. <br>Arrange the containers from <b>smallest capacity</b> to <b>greatest capacity</b>."],
+    "options": [
+      {"text": "Tea kettle → Spoon → Milk tank"},
+      {"text": "Spoon → Tea kettle → Milk tank"},
+      {"text": "Milk tank → Tea kettle → Spoon"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/38.png"
+  },
+  {
+    "questionNo": "Q12",
+    "question": ["Lucas saw a <b>fish tank</b> filled with water in the shop. <br><img width = '35%' src = './assests/images/question/39.png' ><br>The amount of water in the fish tank is measured in ______. (L/mL)"],
+    "input": [""],
+    "answer": ["L"]
+  },
+  {
+    "questionNo": "Q13",
+    "question": ["Zara saw a small bottle of <b>eye drops</b> on the shelf. <br><img width = '35%' src = './assests/images/question/40.png' ><br>The amount of liquid in the bottle is measured in ______. (L/mL)"],
+    "input": [""],
+    "answer": ["mL"]
+  },
+  {
+    "questionNo": "Q14",
+    "question": ["Zara saw these containers.<br>Which one is measured in <b>millilitres (mL)</b>?"],
+    "options": [
+      {"image": "./assests/images/option/41.png"},
+      {"image": "./assests/images/option/42.png"},
+      {"image": "./assests/images/option/43.png"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": ["Lucas looked at the following containers.<br>Which one is measured in <b>litres (L)</b>?"],
+    "options": [
+      {"image": "./assests/images/option/44.png"},
+      {"image": "./assests/images/option/45.png"},
+      {"image": "./assests/images/option/46.png"}
+    ],
+    "answer": 2
+  }
+
+]
+
+
+    }
+  ]
+}
